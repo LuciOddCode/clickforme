@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClickForMe</string>
+    <string name="accessibility_service_description">Lets ClickForMe tap the screen for you while you are using your chosen app.</string>
+
+    <!-- MainActivity Setup -->
+    <string name="setup_title">Quick 2-Step Setup</string>
+    <string name="setup_subtitle">Turn on these two switches once so %1$s can tap for you inside %2$s.</string>
+
+    <!-- Card 1 -->
+    <string name="card1_title">1. Display Over Other Apps</string>
+    <string name="card1_body">Allows the Start/Stop button and tap target to float on top of %1$s.</string>
+    <string name="card1_button">1. Turn On Floating Screen</string>
+    <string name="status_done">Done</string>
+
+    <!-- Card 2 -->
+    <string name="card2_title">2. Tap Control</string>
+    <string name="card2_instruction">Find \"%1$s\" in the list and turn the switch ON.</string>
+    <string name="card2_button">2. Turn On Tap Control</string>
+    <string name="card2_locked_hint">Complete Step 1 first.</string>
+
+    <!-- Android 13+ Restricted Settings Help -->
+    <string name="restricted_help_toggle">Switch greyed out? Tap for help</string>
+    <string name="restricted_help_body">If the switch is greyed out: open Settings &gt; Apps &gt; %1$s &gt; tap the ⋮ menu (top right) &gt; Allow restricted settings, then try again.</string>
+    <string name="restricted_help_button">Open App Settings</string>
+
+    <!-- Ready State -->
+    <string name="ready_title">All Set!</string>
+    <string name="ready_subtitle">Tap the button below to open %1$s. The floating controls will appear automatically.</string>
+    <string name="ready_open_button">Open %1$s</string>
+    <string name="target_not_installed">%1$s isn\'t installed</string>
+
+    <!-- Overlay Controls -->
+    <string name="overlay_start">Start</string>
+    <string name="overlay_stop">Stop</string>
+    <string name="speed_normal">Normal</string>
+    <string name="speed_fast">Fast</string>
+    <string name="speed_turbo">Turbo</string>
+    <string name="overlay_drag_handle_cd">Drag floating controls</string>
+    <string name="overlay_target_cd">Tap target position</string>
+    <string name="auto_stopped_failures">Auto-clicking stopped because taps could not be delivered.</string>
+</resources>
+

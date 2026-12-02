@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_bg">#F8FAFC</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_border">#CBD5E1</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#334155</color>
+
+    <color name="primary_blue">#1D4ED8</color>
+    <color name="primary_blue_dark">#1E40AF</color>
+    <color name="green_ready">#15803D</color>
+    <color name="green_badge_bg">#DCFCE7</color>
+    <color name="red_stop">#B91C1C</color>
+
+    <color name="help_bg">#FEF3C7</color>
+    <color name="help_border">#F59E0B</color>
+    <color name="instruction_bg">#EFF6FF</color>
+
+    <color name="overlay_pill_bg">#E60F172A</color>
+    <color name="overlay_speed_bg">#334155</color>
+    <color name="white">#FFFFFF</color>
+</resources>
+
